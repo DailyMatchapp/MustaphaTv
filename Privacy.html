@@ -1,67 +1,523 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Mustapha Tv</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Satisfy&family=Poppins:wght@300;400;600;800&display=swap');
-        :root { --bg-color: #0f1111; --surface-color: #1b1e1e; --accent-color: #2ecc71; --text-main: #ffffff; --text-dim: #9ca3af; --neo-shadow-out: 8px 8px 16px #080909, -4px -4px 12px #1c2121; }
-        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-main); margin: 0; display: flex; flex-direction: column; align-items: center; }
-        
-        header { width: 100%; padding: 10px 0; background: var(--surface-color); box-shadow: 0 4px 30px rgba(0,0,0,0.5); display: flex; justify-content: center; margin-bottom: 20px; }
-        .header-container { width: 90%; max-width: 1200px; display: flex; justify-content: space-between; align-items: center; }
-        .logo-area { display: flex; align-items: center; gap: 8px; text-decoration: none; }
-        .logo-text { font-family: 'Satisfy', cursive; font-size: 2.1rem; background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .site-icon { width: 40px; height: 40px; filter: drop-shadow(0 0 5px var(--accent-color)); }
-        .header-social { display: flex; gap: 12px; }
-        .header-social a { width: 35px; height: 35px; background: var(--bg-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; transition: 0.3s; box-shadow: var(--neo-shadow-out); font-size: 1.1rem; }
-        .header-social a:hover { background: var(--accent-color); color: #000; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>سياسة الخصوصية | مصطفى تيفي - Mustapha TV</title>
+<link rel="icon" type="image/png" href="https://i.ibb.co/twjQ4Tst/file-000000001e3881f4897ec4dd574ef2ac.png">
+<meta name="description" content="اطلع على سياسة الخصوصية الخاصة بموقع مصطفى تيفي (Mustapha TV)، وكيفية تعاملنا مع بيانات الزوار، ملفات تعريف الارتباط، والروابط الخارجية.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F3D32">
 
-        .container { width: 90%; max-width: 800px; margin: 40px 0; }
-        .back-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-color); text-decoration: none; font-weight: 600; margin-bottom: 20px; transition: 0.3s; }
-        .back-btn:hover { transform: translateX(-5px); }
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-        .content-card { background: var(--surface-color); padding: 40px; border-radius: 25px; box-shadow: var(--neo-shadow-out); line-height: 1.8; }
-        h1 { color: var(--accent-color); border-bottom: 2px solid rgba(46, 204, 113, 0.1); padding-bottom: 10px; }
-        h2 { color: var(--accent-color); font-size: 1.3rem; margin-top: 30px; }
-        p { color: var(--text-dim); }
+<!-- خط Cairo العربي -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet">
 
-        footer { width: 100%; background: var(--surface-color); padding: 40px 0 20px; border-top: 1px solid rgba(46, 204, 113, 0.2); margin-top: auto; text-align: center; }
-        .footer-bottom { font-size: 0.8rem; color: var(--text-dim); }
-    </style>
+<style>
+:root {
+  --g: #145343;
+  --gd: #0B2E26;
+  --glx: #DDF0E8;
+  --bg: #F2F7F4;
+  --surface: #FFFFFF;
+  --surface2: #EAF3EE;
+  --border: #D2E3DB;
+  --text: #182C25;
+  --muted: #5C746B;
+  --radius: 16px;
+  --shadow: 0 3px 12px rgba(11, 46, 38, 0.06);
+  --shadow-md: 0 10px 26px rgba(11, 46, 38, 0.12);
+  --gold: #F2BD4B;
+}
+
+*, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Cairo', 'Segoe UI', -apple-system, BlinkMacSystemFont, Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  min-height: 100svh;
+  direction: rtl;
+  position: relative;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+
+/* خلفية كرة قدم SVG هادئة */
+.pitch-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.pitch-bg svg { width: 100%; height: 100%; }
+.bg-ball-float-1 { animation: calmFloatA 18s ease-in-out infinite; transform-origin: center; }
+.bg-ball-float-2 { animation: calmFloatB 24s ease-in-out infinite; transform-origin: center; }
+@keyframes calmFloatA {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(-14px, -22px) rotate(12deg); }
+}
+@keyframes calmFloatB {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(16px, 20px) rotate(-14deg); }
+}
+
+/* الشريط العلوي */
+.nav {
+  background: linear-gradient(90deg, rgba(10, 38, 31, 0.96), rgba(20, 83, 67, 0.95));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0 18px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 18px rgba(10, 38, 31, 0.18);
+}
+.nav-brand { display: flex; align-items: center; gap: 11px; color: #fff; font-weight: 900; }
+.nav-logo-wrap {
+  width: 42px; height: 42px; border-radius: 10px; background: #222; padding: 0px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18); flex-shrink: 0;
+}
+.nav-logo { width: 100%; height: 100%; object-fit: contain; }
+.nav-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.nav-brand-ar { font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, 0.85); }
+.nav-brand-en { font-size: 20px; font-weight: 900; color: #fff; }
+.nav-brand-en em { color: var(--gold); font-style: normal; }
+.nav-back {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(242, 189, 75, 0.16);
+  border: 1px solid rgba(242, 189, 75, 0.45);
+  color: #FCE29C;
+  font-size: 12px; font-weight: 800; padding: 6px 14px; border-radius: 99px;
+  transition: background 0.2s, transform 0.2s;
+}
+.nav-back:hover { background: rgba(242, 189, 75, 0.26); transform: translateY(-1px); }
+
+/* الهيرو */
+.hero {
+  background: linear-gradient(135deg, #09241D 0%, #103D31 52%, #195E4B 100%);
+  color: #fff;
+  padding: 38px 16px 42px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid rgba(242, 189, 75, 0.35);
+}
+.hero-svg-bg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero-pitch-lines { animation: pitchBreathe 12s ease-in-out infinite; }
+.hero-ball-a { animation: heroDriftA 16s ease-in-out infinite; transform-origin: center; }
+.hero-ball-b { animation: heroDriftB 20s ease-in-out infinite; transform-origin: center; }
+@keyframes pitchBreathe { 0%, 100% { opacity: 0.11; } 50% { opacity: 0.2; } }
+@keyframes heroDriftA { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-14px) rotate(15deg); } }
+@keyframes heroDriftB { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(14px) rotate(-15deg); } }
+
+.hero-content { position: relative; z-index: 1; max-width: 740px; margin: 0 auto; }
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: rgba(255, 255, 255, 0.11); border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #FCE29C; font-size: 12px; font-weight: 700; padding: 5px 15px; border-radius: 99px; margin-bottom: 12px;
+}
+.hero h1 { font-size: clamp(24px, 5vw, 38px); font-weight: 900; line-height: 1.3; margin-bottom: 8px; }
+.hero h1 em { font-style: normal; color: #FCE29C; }
+.hero-sub { font-size: 14.5px; color: rgba(255, 255, 255, 0.85); max-width: 580px; margin: 0 auto; }
+
+/* محتوى سياسة الخصوصية */
+.wrap { max-width: 960px; margin: 0 auto; padding: 26px 16px 10px; }
+
+.policy-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 13px 18px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gd);
+}
+.policy-meta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface2);
+  color: var(--g);
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 12px;
+}
+
+.policy-list { display: flex; flex-direction: column; gap: 16px; }
+.policy-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+.policy-card h2 {
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--gd);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.policy-num {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--surface2);
+  color: var(--g);
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13.5px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+.policy-card p { font-size: 14px; color: var(--muted); line-height: 1.9; margin-bottom: 8px; }
+.policy-card p:last-child { margin-bottom: 0; }
+.policy-card ul {
+  margin: 8px 0 4px;
+  padding-right: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.policy-card li { margin-bottom: 6px; line-height: 1.85; }
+.policy-card strong { color: var(--text); }
+
+.policy-cta {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #0B2E26 0%, #145343 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  box-shadow: var(--shadow-md);
+}
+.policy-cta h3 { font-size: 17px; font-weight: 900; margin-bottom: 4px; }
+.policy-cta p { font-size: 13.5px; color: rgba(255, 255, 255, 0.84); }
+.policy-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, #FCE29C, #F2BD4B);
+  color: #0B2E26;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 11px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 0 #B68728;
+  transition: transform 0.2s;
+}
+.policy-cta-btn:hover { transform: translateY(-2px); }
+
+/* الفوتر */
+.site-footer {
+  background: linear-gradient(135deg, #09241D 0%, #0E352C 60%, #154F40 100%);
+  color: #fff;
+  margin-top: 44px;
+  padding: 44px 18px 0;
+  border-top: 3px solid rgba(242, 189, 75, 0.35);
+}
+.footer-container {
+  max-width: 1150px; margin: auto; display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr; gap: 36px; padding-bottom: 34px;
+}
+.footer-brand { max-width: 420px; }
+.footer-logo {
+  width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;
+  background: rgba(242, 189, 75, 0.14); border: 1px solid rgba(242, 189, 75, 0.35);
+  color: var(--gold); border-radius: 14px; margin-bottom: 14px;
+}
+.footer-title { display: flex; flex-direction: column; gap: 2px; font-size: 21px; font-weight: 900; color: #fff; }
+.footer-title span { color: var(--gold); font-size: 13px; direction: ltr; text-align: right; font-weight: 800; }
+.footer-description { color: rgba(255, 255, 255, 0.78); font-size: 13.5px; line-height: 1.9; margin-top: 12px; }
+.footer-links h3, .footer-contact h3 {
+  font-size: 15.5px; font-weight: 900; margin-bottom: 16px; color: var(--gold);
+  display: flex; align-items: center; gap: 7px;
+}
+.footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8); font-size: 13.5px; font-weight: 600;
+  transition: color 0.2s, transform 0.2s;
+}
+.footer-links a:hover { color: var(--gold); transform: translateX(-4px); }
+.footer-contact p { color: rgba(255, 255, 255, 0.78); font-size: 13.5px; line-height: 1.8; margin-bottom: 15px; }
+.footer-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px 14px; border-radius: 11px; font-size: 12.5px; font-weight: 800;
+  color: #fff; border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08); transition: all 0.22s ease;
+}
+.social-btn:hover { background: rgba(255, 255, 255, 0.16); transform: translateY(-2px); }
+.social-btn.telegram:hover { border-color: #38A7DC; color: #7DD3FC; }
+.social-btn.whatsapp:hover { border-color: #25D366; color: #86EFAC; }
+.social-btn.email:hover { border-color: var(--gold); color: #FCE29C; }
+.footer-bottom { max-width: 1150px; margin: auto; border-top: 1px solid rgba(255, 255, 255, 0.14); padding: 18px 0 22px; text-align: center; }
+.footer-bottom p { font-size: 12.5px; color: rgba(255, 255, 255, 0.72); line-height: 1.8; }
+.footer-bottom strong { color: var(--gold); }
+.footer-note { margin-top: 4px; font-size: 11.5px !important; opacity: 0.75; }
+
+@media (max-width: 760px) {
+  .footer-container { grid-template-columns: 1fr; gap: 26px; }
+  .footer-brand { max-width: 100%; }
+  .footer-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .footer-links h3 { grid-column: 1 / -1; }
+  .social-btn { flex: 1; min-width: 115px; }
+}
+@media (max-width: 480px) {
+  .policy-card { padding: 18px 15px; }
+  .nav-brand-en { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
 </head>
 <body>
 
-<header>
-    <div class="header-container">
-        <a href="index.html" class="logo-area">
-                 <div class="logo-text">Mustapha Tv</div>
-        </a>
-        
-    </div>
-</header>
-
-<div class="container">
-    <a href="https://mustaphatv.vercel.app/" class="back-btn"><i class='bx bx-left-arrow-alt'></i> Back to Home</a>
-    <div class="content-card">
-        <h1>Privacy Policy</h1>
-        <p>Your privacy is important to us. This policy explains how Live Matches handles your information.</p>
-        
-        <h2>1. Information Collection</h2>
-        <p>We do not collect personal data like names or addresses. We may collect anonymous data such as IP addresses for security and analytics.</p>
-        
-        <h2>2. Cookies</h2>
-        <p>We use cookies to save your preferences and ensure the stream player works correctly on your device.</p>
-        
-        <h2>3. Third-Party Links</h2>
-        <p>Our site links to external video providers. We are not responsible for the content or policies of these external websites.</p>
-    </div>
+<!-- خلفية ملعب وكرات قدم SVG خفيفة -->
+<div class="pitch-bg" aria-hidden="true">
+  <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" fill="none">
+    <circle cx="600" cy="450" r="190" stroke="#145343" stroke-width="1.5" stroke-opacity="0.08" stroke-dasharray="8 8"/>
+    <line x1="0" y1="450" x2="1200" y2="450" stroke="#145343" stroke-width="1.2" stroke-opacity="0.06"/>
+    <g class="bg-ball-float-1" opacity="0.07" stroke="#145343" stroke-width="2">
+      <circle cx="1030" cy="240" r="54"/>
+      <polygon points="1030,210 1056,229 1046,260 1014,260 1004,229" fill="#145343" fill-opacity="0.25"/>
+      <line x1="1030" y1="210" x2="1030" y2="186"/>
+      <line x1="1056" y1="229" x2="1080" y2="220"/>
+      <line x1="1046" y1="260" x2="1064" y2="282"/>
+      <line x1="1014" y1="260" x2="996" y2="282"/>
+      <line x1="1004" y1="229" x2="980" y2="220"/>
+    </g>
+    <g class="bg-ball-float-2" opacity="0.06" stroke="#145343" stroke-width="2">
+      <circle cx="160" cy="640" r="68"/>
+      <polygon points="160,604 192,627 180,665 140,665 128,627" fill="#145343" fill-opacity="0.22"/>
+    </g>
+  </svg>
 </div>
 
-<footer>
-    <div class="footer-bottom">&copy; 2026 Mustapha Tv - All Rights Reserved.</div>
+<nav class="nav" aria-label="التنقل الرئيسي">
+  <a href="/" class="nav-brand">
+    <div class="nav-logo-wrap">
+      <img src="https://i.ibb.co/twjQ4Tst/file-000000001e3881f4897ec4dd574ef2ac.png" alt="شعار مصطفى تيفي mustapha TV" class="nav-logo" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <svg style="display:none" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#145343" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <polygon points="12 7 16 10 14.5 15 9.5 15 8 10" fill="#145343" fill-opacity="0.18"/>
+      </svg>
+    </div>
+    <div class="nav-brand-text">
+      <span class="nav-brand-ar">مصطفى تيفي</span>
+      <span class="nav-brand-en">mustapha<em>TV</em></span>
+    </div>
+  </a>
+  <div class="nav-right">
+    <a href="/" class="nav-back">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      العودة للمباريات
+    </a>
+  </div>
+</nav>
+
+<div class="hero">
+  <svg class="hero-svg-bg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+    <g class="hero-pitch-lines" stroke="#ffffff" stroke-width="1.5">
+      <circle cx="600" cy="150" r="105"/>
+      <line x1="600" y1="0" x2="600" y2="300"/>
+    </g>
+    <g class="hero-ball-a" opacity="0.13" stroke="#FCE29C" stroke-width="1.8">
+      <circle cx="190" cy="95" r="32"/>
+      <polygon points="190,76 206,88 200,107 180,107 174,88" fill="#FCE29C" fill-opacity="0.2"/>
+    </g>
+    <g class="hero-ball-b" opacity="0.12" stroke="#FCE29C" stroke-width="1.8">
+      <circle cx="1010" cy="200" r="38"/>
+      <polygon points="1010,178 1029,192 1022,214 998,214 991,192" fill="#FCE29C" fill-opacity="0.2"/>
+    </g>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">الشفافية وحماية المستخدم · Mustapha TV</div>
+    <h1>سياسة الخصوصية لـ <em>مصطفى تيفي</em></h1>
+    <p class="hero-sub">نلتزم باحترام خصوصية زوارنا وتوضيح آلية عمل الموقع والبيانات التقنية المستخدمة بشكل شفاف وواضح.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="policy-meta">
+    <span>وثيقة سياسة الخصوصية والاستخدام</span>
+    <span class="policy-meta-badge">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      آخر تحديث: ديسمبر 2026
+    </span>
+  </div>
+
+  <div class="policy-list">
+
+    <article class="policy-card">
+      <h2><span class="policy-num">1</span> مقدمة والتزامنا بالخصوصية</h2>
+      <p>
+        مرحباً بك في موقع <strong>مصطفى تيفي (Mustapha TV)</strong>. خصوصية زوارنا لها أهمية بالغة لدينا. توضح هذه الوثيقة أنواع المعلومات التقنية التي قد يتم التعامل معها عند زيارتك للموقع، وكيفية حمايتها، وحقوقك كمستخدم.
+      </p>
+      <p>
+        يعمل موقع مصطفى تيفي كمنصة مجانية لعرض مواعيد وجداول مباريات كرة القدم، ولا يتطلب منك إنشاء حساب أو تسجيل دخول أو تقديم أي بيانات شخصية أو بنكية.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">2</span> المعلومات التقنية التي قد تُجمع تلقائياً</h2>
+      <p>عند تصفحك للموقع، قد تقوم الخوادم أو أدوات التحليل والأمان (مثل شبكة <strong>Cloudflare</strong>) بجمع بيانات تقنية عامة غير مُعرِّفة لهويتك الشخصية، وذلك لتحسين السرعة والأمان فقط، وتشمل:</p>
+      <ul>
+        <li>نوع المتصفح ونظام التشغيل (مثل تمييز أجهزة أندرويد لعرض بطاقة التطبيق المناسبة).</li>
+        <li>البلد أو المنطقة الزمنية بشكل عام لضبط التصفح وتحسين استجابة الخادم.</li>
+        <li>إحصائيات الزيارات العامة والأداء لقياس سرعة تحميل الصفحات ومعالجة الأعطال.</li>
+      </ul>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">3</span> ملفات تعريف الارتباط (Cookies)</h2>
+      <p>
+        قد يستخدم الموقع أو مزودو البنية التحتية ملفات تعريف ارتباط تقنية ضرورية لحفظ تفضيلات التصفح والحماية من الهجمات الإلكترونية. يمكنك في أي وقت تعطيل أو حذف ملفات تعريف الارتباط من إعدادات متصفحك، مع العلم أن الموقع سيستمر في عرض جدول المباريات بشكل طبيعي.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">4</span> الروابط الخارجية ومصادر البث</h2>
+      <p>
+        عند الضغط على أي مباراة أو زر تحميل التطبيق، قد يتم توجيهك إلى صفحات أو نطاقات خارجية تابعة لأطراف ثالثة. موقع <strong>مصطفى تيفي</strong> لا يتحكم في سياسات الخصوصية أو المحتوى الخاص بتلك المواقع الخارجية، وننصحك بمراجعة سياسة الخصوصية الخاصة بكل موقع تنتقل إليه.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">5</span> أمان البيانات وعدم طلب معلومات حساسة</h2>
+      <p>
+        موقع مصطفى تيفي مجاني 100%. نحن لا نطلب منك مطلقاً أي كلمات مرور، أرقام بطاقات بنكية، أو معلومات شخصية حساسة. وفي حال تواصلك معنا طوعاً عبر صفحة "اتصل بنا" أو البريد الإلكتروني، تُستخدم بيانات تواصلك فقط للرد على استفسارك ولا يتم بيعها أو مشاركتها مع أي جهة تسويقية.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">6</span> حقوق النشر وطلبات الإزالة</h2>
+      <p>
+        نحترم حقوق الملكية الفكرية للجميع. إذا كنت مالكاً لحقوق أي محتوى وترى أن هناك رابطاً يستوجب المراجعة أو الإزالة، أو لديك أي ملاحظة تتعلق بالخصوصية، يمكنك مراسلتنا مباشرة وسنتعامل مع الطلب بكل جدية وسرعة.
+      </p>
+    </article>
+
+    <article class="policy-card">
+      <h2><span class="policy-num">7</span> تحديثات سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث بنود سياسة الخصوصية هذه من وقت لآخر لتواكب التطورات التقنية أو التنظيمية للموقع، وسيتم نشر أي تعديل هنا مع تحديث تاريخ "آخر تحديث" في أعلى الصفحة. استمرارك في استخدام الموقع يعني موافقتك على هذه السياسة.
+      </p>
+    </article>
+
+  </div>
+
+  <div class="policy-cta">
+    <div>
+      <h3>هل لديك استفسار حول سياسة الخصوصية؟</h3>
+      <p>يسعدنا توضيح أي نقطة أو استقبال طلباتك عبر صفحة التواصل المباشر.</p>
+    </div>
+    <a href="/contact" class="policy-cta-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      انتقل إلى اتصل بنا
+    </a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-logo" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polygon points="12 6.5 16.5 9.8 14.8 15 9.2 15 7.5 9.8" fill="currentColor" fill-opacity="0.22"/>
+          <line x1="12" y1="6.5" x2="12" y2="2"/>
+          <line x1="16.5" y1="9.8" x2="21.5" y2="8.2"/>
+          <line x1="14.8" y1="15" x2="17.8" y2="20"/>
+          <line x1="9.2" y1="15" x2="6.2" y2="20"/>
+          <line x1="7.5" y1="9.8" x2="2.5" y2="8.2"/>
+        </svg>
+      </div>
+      <strong class="footer-title">
+        مصطفى تيفي
+        <span>Mustapha TV</span>
+      </strong>
+      <p class="footer-description">
+        منصتك الرياضية الشاملة لمتابعة جدول ومواعيد مباريات اليوم،
+        والنتائج المباشرة لأهم البطولات العربية والعالمية، بتصميم أنيق
+        وتجربة تصفح سريعة ومجانية بالكامل.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        روابط سريعة
+      </h3>
+      <a href="/">الرئيسية</a>
+      <a href="/#matches">مباريات اليوم</a>
+      <a href="/#about">من نحن</a>
+      <a href="/contact">اتصل بنا</a>
+      <a href="/privacy">سياسة الخصوصية</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        تواصل معنا
+      </h3>
+      <p>للاستفسارات، الإبلاغ عن مشكلة، أو متابعة آخر التحديثات:</p>
+      <div class="footer-social">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn telegram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          تيليجرام
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.24.69-1.42 1.32-1.96 1.4-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.71-.16 1.4z"/></svg>
+          واتساب
+        </a>
+        <a href="mailto:YOUR_EMAIL" class="social-btn email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          البريد الإلكتروني
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 <strong>مصطفى تيفي | Mustapha TV</strong> — جميع الحقوق محفوظة.</p>
+    <p class="footer-note">تم تصميم الموقع بعناية لتوفير تجربة متابعة رياضية سريعة ومريحة لجميع المستخدمين.</p>
+  </div>
 </footer>
 
 </body>
