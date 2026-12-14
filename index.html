@@ -1,1180 +1,1107 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <title>Mustapha Tv  - Premium Live Sports Streaming</title>
-    <link rel="icon" type="image/png" href="https://i.ibb.co/zHBFXsNb/Picsart-26-06-13-07-33-13-371.png">
-    <meta name="description" content="Watch live football, UFC, Boxing, and Basketball matches online in high quality. Live Matches offers the best premium streaming experience for sports fans.">
-    <meta name="keywords" content="live stream, football live, ufc live, boxing stream, watch sports online, Live Matches, soccer live, premium stream">
-    <meta name="robots" content="index, follow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>مصطفى تيفي | Mustapha TV — مباريات اليوم بث مباشر مجاناً HD</title>
+<link rel="icon" type="image/png" href="https://i.ibb.co/twjQ4Tst/file-000000001e3881f4897ec4dd574ef2ac.png">
+<meta name="description" content="تابع جدول مباريات اليوم بث مباشر مجاناً على مصطفى تيفي (Mustapha TV) بجودة HD وبدون اشتراك، تغطية شاملة للدوري الإنجليزي، دوري أبطال أوروبا، والبطولات العربية والعالمية.">
+<meta name="keywords" content="مصطفى تيفي,mustapha tv,mustapha tv apk,مصطفى تيفي بث مباشر,mustapha tv live,تحميل مصطفى تيفي,مباريات اليوم بث مباشر,مصطفى تيفي بدون اشتراك,mustapha tv 2026,مشاهدة مباريات مجانا,مصطفى تيفي الدوري الانجليزي,مصطفى تيفي دوري أبطال أوروبا">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="googlebot" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0F3D32">
 
-    <!-- Boxicons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <style>
-        /* استيراد الخطوط */
-        @import url('https://fonts.googleapis.com/css2?family=Satisfy&family=Poppins:wght@300;400;600;800&display=swap');
+<!-- تحسين شكل المشاركة على واتساب وتيليجرام -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="مصطفى تيفي | Mustapha TV — مباريات اليوم بث مباشر">
+<meta property="og:description" content="شاهد أهم مباريات اليوم مباشرة مجاناً وبجودة عالية HD على موقع مصطفى تيفي.">
 
+<!-- خط Cairo العربي لوضوح وجمال القراءة -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet">
 
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- manifest removed to disable PWA install prompt -->
 
+<!-- Preconnect -->
+<link rel="preconnect" href="https://cdn.kora-api.org" crossorigin>
+<link rel="dns-prefetch" href="https://cdn.kora-api.org">
 
-*, *::before, *::after {
-    box-sizing: border-box;
+<style>
+:root {
+  /* ألوان الملاعب الهادئة (أخضر زمردي + ذهبي) */
+  --g: #145343;
+  --gd: #0B2E26;
+  --glx: #DDF0E8;
+
+  /* الخلفيات */
+  --bg: #F2F7F4;
+  --surface: #FFFFFF;
+  --surface2: #EAF3EE;
+
+  /* النصوص والحدود */
+  --border: #D2E3DB;
+  --text: #182C25;
+  --muted: #5C746B;
+
+  /* تفاصيل */
+  --radius: 16px;
+  --shadow: 0 3px 12px rgba(11, 46, 38, 0.06);
+  --shadow-md: 0 10px 26px rgba(11, 46, 38, 0.12);
+  --gold: #F2BD4B;
+
+  /* ألوان الحالة */
+  --success: #16A34A;
+  --danger: #E11D48;
+  --warning: #D97706;
 }
 
-html, body {
-    overflow-x: hidden; /* لمنع الحركة الجانبية تماماً */
-    width: 100%;
-    margin: 0;
-    padding: 0;
+/* RESET */
+*, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Cairo', 'Segoe UI', -apple-system, BlinkMacSystemFont, Tahoma, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100svh;
+  direction: rtl;
+  position: relative;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* خلفية كرة قدم SVG هادئة لكامل الصفحة */
+.pitch-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.pitch-bg svg {
+  width: 100%;
+  height: 100%;
+}
+.bg-ball-float-1 { animation: calmFloatA 18s ease-in-out infinite; transform-origin: center; }
+.bg-ball-float-2 { animation: calmFloatB 24s ease-in-out infinite; transform-origin: center; }
+
+@keyframes calmFloatA {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(-14px, -22px) rotate(12deg); }
+}
+@keyframes calmFloatB {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(16px, 20px) rotate(-14deg); }
 }
 
+/* الشريط العلوي NAV */
+.nav {
+  background: linear-gradient(90deg, rgba(10, 38, 31, 0.96), rgba(20, 83, 67, 0.95));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0 18px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 18px rgba(10, 38, 31, 0.18);
+}
+.nav-brand { display: flex; align-items: center; gap: 11px; color: #fff; font-weight: 900; }
+.nav-logo-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #222;
+  padding: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.nav-logo { width: 100%; height: 100%; object-fit: contain; }
+.nav-brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.nav-brand-ar { font-size: 12px; font-weight: 700; color: rgba(255, 255, 255, 0.85); }
+.nav-brand-en { font-size: 20px; font-weight: 900; color: #fff; letter-spacing: -0.3px; }
+.nav-brand-en em { color: var(--gold); font-style: normal; }
+.nav-right { display: flex; align-items: center; gap: 8px; }
+.nav-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  white-space: nowrap;
+}
+.nav-tag-free {
+  background: rgba(242, 189, 75, 0.16);
+  border-color: rgba(242, 189, 75, 0.45);
+  color: #FCE29C;
+}
 
-        :root {
-            --bg-color: #0f1111;
-            --surface-color: #1b1e1e;
-            --accent-color: #2ecc71;
-            --text-main: #ffffff;
-            --text-dim: #9ca3af;
-            --neo-shadow-out: 8px 8px 16px #080909, -4px -4px 12px #1c2121;
-            --neo-shadow-in: inset 4px 4px 8px #080909, inset -4px -4px 8px #1c2121;
-        }
+/* الواجهة الرئيسية HERO مع خلفية ملعب SVG متحركة */
+.hero {
+  background: linear-gradient(135deg, #09241D 0%, #103D31 52%, #195E4B 100%);
+  color: #fff;
+  padding: 38px 16px 44px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid rgba(242, 189, 75, 0.35);
+}
+.hero-svg-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-pitch-lines {
+  animation: pitchBreathe 12s ease-in-out infinite;
+}
+.hero-ball-a {
+  animation: heroDriftA 16s ease-in-out infinite;
+  transform-origin: center;
+}
+.hero-ball-b {
+  animation: heroDriftB 20s ease-in-out infinite;
+  transform-origin: center;
+}
+@keyframes pitchBreathe {
+  0%, 100% { opacity: 0.11; }
+  50% { opacity: 0.2; }
+}
+@keyframes heroDriftA {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-14px) rotate(15deg); }
+}
+@keyframes heroDriftB {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(14px) rotate(-15deg); }
+}
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            scroll-behavior: smooth;
-        }
+.hero-content { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; }
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 15px;
+  border-radius: 99px;
+  margin-bottom: 14px;
+  backdrop-filter: blur(4px);
+}
+.hero h1 {
+  font-size: clamp(22px, 5vw, 40px);
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+.hero h1 em { font-style: normal; color: #FCE29C; }
+.hero-sub {
+  font-size: clamp(13px, 2.5vw, 15px);
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
 
-       /* الهيدر المطور */
-        header {
-            width: 100%;
-            padding: 10px 0;
-            background: var(--surface-color);
-            box-shadow: 0 4px 30px rgba(0,0,0,0.5);
-            margin-bottom: 20px;
-            display: flex;
-            justify-content: center; /* لتوسيط المحتوى الداخلي */
-        }
+/* التخطيط الرئيسي */
+.wrap { max-width: 1200px; margin: 0 auto; padding: 18px 16px; }
 
-        .header-container {
-            width: 90%;
-            max-width: 1200px;
-            display: flex;
-            justify-content: space-between; /* توزيع المحتوى يمين ويسار */
-            align-items: center;
-        }
+/* شريط التاريخ */
+.date-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  box-shadow: var(--shadow);
+}
+.date-bar h2 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--gd);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+}
+.live-dot {
+  width: 10px;
+  height: 10px;
+  background: var(--danger);
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.5);
+  animation: livePulse 1.6s infinite;
+  flex-shrink: 0;
+}
+@keyframes livePulse {
+  0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.55); opacity: 1; }
+  70% { box-shadow: 0 0 0 8px rgba(225, 29, 72, 0); opacity: 0.7; }
+  100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); opacity: 1; }
+}
+.auto-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface2);
+  padding: 4px 10px;
+  border-radius: 99px;
+}
 
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
+/* بطاقة التطبيق للأندرويد */
+.app-card {
+  display: none;
+  background: linear-gradient(135deg, #0B2E26 0%, #145343 60%, #1C6B56 100%);
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-md);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: transform 0.2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.app-card:active { transform: scale(0.985); }
+.app-card-inner { display: none; align-items: center; gap: 14px; margin-bottom: 14px; }
+.app-card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: #fff;
+  object-fit: contain;
+  padding: 6px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+}
+.app-card-info { flex: 1; min-width: 0; }
+.app-card-title { font-size: 17px; font-weight: 900; line-height: 1.3; }
+.app-card-sub { font-size: 13px; opacity: 0.9; line-height: 1.45; margin: 2px 0 6px; }
+.app-card-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.app-card-stars { font-size: 12px; font-weight: 800; color: #FCE29C; white-space: nowrap; }
+.app-card-chip {
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 2px 9px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.app-card-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 16px;
+  background: linear-gradient(180deg, #FCE29C, #F2BD4B);
+  color: #0B2E26;
+  font-size: 16px;
+  font-weight: 900;
+  border-radius: 14px;
+  box-shadow: 0 4px 0 #B68728, 0 8px 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  animation: appPulse 2.6s ease-in-out infinite;
+}
+.app-card-btn::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; left: -40%; width: 35%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-20deg);
+  animation: appShine 3.4s ease-in-out infinite;
+}
+.app-card-btn svg { flex-shrink: 0; }
+.app-card-btn-tag {
+  background: #0B2E26;
+  color: #FCE29C;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+@keyframes appPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.02); } }
+@keyframes appShine { 0%, 55% { left: -40%; } 100% { left: 120%; } }
 
-        .site-icon {
-            width: 40px;
-            height: 40px; 
-            object-fit: contain;
-            filter: drop-shadow(0 0 5px var(--accent-color));
-        }
+/* شبكة المباريات */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
 
-        .logo-text {
-            font-family: 'Satisfy', cursive;
-            font-size: 2.1rem; /* تم تصغير الخط قليلاً ليتناسب مع الهيدر الجديد */
-            font-weight: 400;
-            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            display: inline-block;
-            transform: rotate(-1deg);
-            letter-spacing: 1px;
-            cursor: pointer;
-        }
+/* بطاقة المباراة */
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #A7CFC0;
+}
+.card.finished { opacity: 0.68; pointer-events: none; }
+.card-head {
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  padding: 9px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.league-row { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.league-img { width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
+.league-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
-        .header-social {
-            display: flex;
-            gap: 12px;
-        }
+/* شارات الحالة */
+.badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.badge-live { background: #FFE4E9; color: #BE123C; border: 1px solid #FECDD6; }
+.badge-live .dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--danger);
+  border-radius: 50%;
+  animation: livePulse 1.4s infinite;
+}
+.badge-upcoming { background: #E3F2EC; color: #145343; border: 1px solid #C2E2D6; }
+.badge-finished { background: #EBF0EE; color: #5E6E68; }
 
-        .header-social a {
-            width: 35px;
-            height: 35px;
-            background: var(--bg-color);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-decoration: none;
-            transition: 0.3s;
-            box-shadow: var(--neo-shadow-out);
-            font-size: 1.1rem;
-        }
+/* جسم البطاقة */
+.card-body { padding: 16px 12px 14px; flex: 1; display: flex; align-items: center; }
+.teams { width: 100%; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+.team { display: flex; flex-direction: column; align-items: center; gap: 7px; }
+.team-logo { width: 48px; height: 48px; object-fit: contain; transition: transform 0.2s; }
+.card:hover .team-logo { transform: scale(1.06); }
+.team-name { font-size: 13px; font-weight: 800; text-align: center; line-height: 1.3; color: var(--text); }
+.center-col { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 70px; }
+.score { font-size: 24px; font-weight: 900; color: var(--gd); letter-spacing: 2px; }
+.kick-time {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--g);
+  background: var(--surface2);
+  padding: 3px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.kick-label { font-size: 11px; font-weight: 700; color: var(--muted); }
 
-        .header-social a:hover {
-            background: var(--accent-color);
-            transform: translateY(-3px);
-            color: #000;
-        }
+/* ذيل البطاقة */
+.card-foot {
+  border-top: 1px solid var(--border);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: linear-gradient(90deg, #0E352C, #165947);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  transition: background 0.2s;
+}
+.card:hover .card-foot {
+  background: linear-gradient(90deg, #145343, #1D705A);
+}
+.card-foot svg { flex-shrink: 0; }
 
-      
-      
-      
-       
+/* حالات التحميل والخطأ */
+.state {
+  text-align: center;
+  padding: 56px 20px;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.state-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface2);
+  color: var(--g);
+  border-radius: 16px;
+}
+.state h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; color: var(--text); }
+.state p { font-size: 14px; }
+.spinner {
+  width: 42px;
+  height: 42px;
+  border: 3.5px solid var(--glx);
+  border-top-color: var(--g);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 14px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
 
-        /* العناوين */
-        .section-header {
-            width: 90%;
-            max-width: 1200px;
-            margin: 20px 0 15px 0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
+/* الفوتر المحسّن */
+.site-footer {
+  background: linear-gradient(135deg, #09241D 0%, #0E352C 60%, #154F40 100%);
+  color: #fff;
+  margin-top: 44px;
+  padding: 44px 18px 0;
+  direction: rtl;
+  position: relative;
+  border-top: 3px solid rgba(242, 189, 75, 0.35);
+}
+.footer-container {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr;
+  gap: 36px;
+  padding-bottom: 34px;
+}
+.footer-brand { max-width: 420px; }
+.footer-logo {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(242, 189, 75, 0.14);
+  border: 1px solid rgba(242, 189, 75, 0.35);
+  color: var(--gold);
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+.footer-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 21px;
+  font-weight: 900;
+  color: #fff;
+}
+.footer-title span {
+  color: var(--gold);
+  font-size: 13px;
+  direction: ltr;
+  text-align: right;
+  font-weight: 800;
+}
+.footer-description {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13.5px;
+  line-height: 1.9;
+  margin-top: 12px;
+}
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 15.5px;
+  font-weight: 900;
+  margin-bottom: 16px;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s, transform 0.2s;
+}
+.footer-links a:hover {
+  color: var(--gold);
+  transform: translateX(-4px);
+}
+.footer-contact p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13.5px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+.footer-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 11px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  transition: all 0.22s ease;
+}
+.social-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-2px);
+}
+.social-btn.telegram:hover { border-color: #38A7DC; color: #7DD3FC; }
+.social-btn.whatsapp:hover { border-color: #25D366; color: #86EFAC; }
+.social-btn.email:hover { border-color: var(--gold); color: #FCE29C; }
 
-        .section-header h2 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--text-main);
-            margin: 0;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .section-header .line {
-            flex-grow: 1;
-            height: 2px;
-            background: linear-gradient(90deg, var(--accent-color), transparent);
-        }
-
-        /* Matches Slider */
-        .matches-slider-container {
-            width: 95%;
-            max-width: 1200px;
-            position: relative;
-            display: flex;
-            align-items: center;
-            margin-bottom: 10px;
-        }
-
-        .matches-wrapper {
-            display: flex;
-            overflow-x: auto;
-            scroll-behavior: smooth;
-            gap: 20px;
-            padding: 15px 30px;
-            scrollbar-width: none;
-        }
-        .matches-wrapper::-webkit-scrollbar { display: none; }
-
-        /* Match Card */
-        .match-card {
-            min-width: 240px;
-            background: var(--surface-color);
-            border-radius: 20px;
-            text-align: center;
-            cursor: pointer;
-            transition: 0.3s ease;
-            box-shadow: var(--neo-shadow-out);
-            border: 1px solid rgba(255,255,255,0.02);
-            flex-shrink: 0;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .match-card.active { box-shadow: var(--neo-shadow-in); transform: scale(0.98); border-color: var(--accent-color); }
-
-        .card-status-bar {
-            background: rgba(0,0,0,0.2);
-            padding: 8px 12px;
-            font-size: 10px;
-            font-weight: 600;
-            display: flex;
-            justify-content: space-between;
-        }
-
-        .category-name { color: var(--accent-color); }
-        .status-live { margin-right:5px ;
-        color: #ff4757; animation: blink 1.5s infinite; }
-
-        @keyframes blink { 0% {opacity: 1} 50% {opacity: 0.4} 100% {opacity: 1} }
-
-        .card-body {
-            padding: 15px 10px;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-        }
-
-        .team-box { display: flex; flex-direction: column; align-items: center; width: 40%; }
-        .team-box img { width: 40px; height: 40px; object-fit: contain; }
-        .team-name { font-size: 0.75rem; font-weight: 700; margin-top: 5px; }
-        .vs-divider { color: var(--accent-color); font-weight: 900; font-size: 0.8rem; }
-
-        .match-footer {
-            padding: 8px;
-            font-size: 0.8rem;
-            color: var(--text-dim);
-            border-top: 1px solid rgba(255,255,255,0.03);
-        }
-
-         .nav-btn {
-            background: var(--surface-color); box-shadow: var(--neo-shadow-out); border: 1px solid rgba(255,255,255,0.03);
-            width: 30px; height: 60px; border-radius: 10%; color: white; cursor: pointer;
-            position: absolute; z-index: 5; display: flex; align-items: center; justify-content: center;
-        }
-
-        .prev { left: -14px; } .next { right: -15px; }
-
-        /* Player Section */
-        .player-container {
-            width: 95%;
-            max-width: 920px;
-            background: var(--surface-color);
-            border-radius: 25px;
-            padding: 15px;
-            box-shadow: var(--neo-shadow-out);
-            position: relative;
-            margin-bottom: 20px;
-        }
-
-        .player-box { width: 100%; padding-top: 56.25%; background: #000; border-radius: 20px; position: relative; overflow: hidden; }
-        iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
-
-        /* زر التحديث فوق المشغل مباشرة */
-        #refresh-overlay { 
-            position: absolute; 
-            top: 30px; 
-            right: 30px; 
-            opacity: 0; 
-            transition: 0.3s; 
-            z-index: 10; 
-        }
-        .player-container:hover #refresh-overlay { opacity: 1; }
-        
-        .btn-refresh { 
-            background: rgba(27, 30, 30, 0.3); 
-            border: 1px solid var(--accent-color); 
-            color: white; 
-            padding: 10px 18px; 
-            border-radius: 30px; 
-            cursor: pointer; 
-            font-size: 12px; 
-            display: flex; 
-            align-items: center; 
-            gap: 8px; 
-            font-weight: bold; 
-            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-        }
-
-        /* تنبيه القنوات */
-        .stream-notice {
-            width: 90%;
-            max-width: 920px;
-            background: rgba(231, 76, 60, 0.1);
-            border-left: 4px solid #e74c3c;
-            padding: 12px 20px;
-            border-radius: 10px;
-            margin-bottom: 40px;
-            font-size: 0.85rem;
-            color: #fab1a0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        /* Footer المتطور والمتجاوب */
-        .premium-footer {
-            width: 100%;
-            background: var(--surface-color);
-            padding: 50px 0 20px 0;
-            border-top: 1px solid rgba(46, 204, 113, 0.2);
-            margin-top: auto;
-        }
-
-        .footer-grid {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 40px;
-        }
-
-        .footer-about .logo-text { font-size: 2rem; transform: none; margin-bottom: 15px; }
-        .footer-about p { font-size: 0.9rem; color: var(--text-dim); line-height: 1.6; }
-
-        .footer-title {
-            color: var(--accent-color);
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        .footer-links { list-style: none; padding: 0; }
-        .footer-links li { margin-bottom: 12px; }
-        .footer-links a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; transition: 0.3s; display: flex; align-items: center; gap: 8px; }
-        .footer-links a:hover { color: var(--accent-color); transform: translateX(5px); }
-
-        .footer-social { display: flex; gap: 15px; margin-top: 50px; }
-        .footer-social a { width: 38px; height: 38px; background: var(--bg-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: 0.3s; box-shadow: var(--neo-shadow-out); text-decoration: none; }
-        .footer-social a:hover { background: var(--accent-color); transform: translateY(-3px); }
-
-        .footer-bottom {
-            width: 90%;
-            max-width: 1200px;
-            margin: 40px auto 0;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255,255,255,0.05);
-            text-align: center;
-            font-size: 0.8rem;
-            color: var(--text-dim);
-        }
-        
-        
-        
-        
-    
-
+/* حقوق النشر */
 .footer-bottom {
-    padding-top: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    font-size: 0.75rem;
-    color: var(--text-dim);
+  max-width: 1150px;
+  margin: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 18px 0 22px;
+  text-align: center;
+}
+.footer-bottom p { font-size: 12.5px; color: rgba(255, 255, 255, 0.72); line-height: 1.8; }
+.footer-bottom strong { color: var(--gold); }
+.footer-note { margin-top: 4px; font-size: 11.5px !important; opacity: 0.75; }
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 760px) {
+  .footer-container { grid-template-columns: 1fr; gap: 26px; }
+  .footer-brand { max-width: 100%; }
+  .footer-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .footer-links h3 { grid-column: 1 / -1; }
+  .social-btn { flex: 1; min-width: 115px; }
+}
+@media (max-width: 440px) {
+  .grid { grid-template-columns: 1fr; }
+  .team-logo { width: 40px; height: 40px; }
+  .score { font-size: 20px; }
+  .nav-brand-en { font-size: 17px; }
+  .nav-tag { padding: 4px 9px; font-size: 10.5px; }
 }
 
-/* تحسين استجابة الفوتر للهواتف */
-@media (max-width: 480px) {
-    .footer-desc {
-        font-size: 0.8rem;
-        padding: 0 10px;
-    }
+/* احترام تقليل الحركة للمستخدمين */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
-        
-        
+</style>
 
-        /* تنبيه حالة الإنترنت */
-        #net-status {
-            position: fixed;
-            bottom: 50%;
-            left: 50%;
-            transform: translateX(-50%);
-            padding: 12px 25px;
-            border-radius: 12px;
-            font-size: 14px;
-            font-weight: 600;
-            z-index: 10000;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-            opacity: 0;
-            visibility: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-        }
-        #net-status.show {
-            opacity: 1;
-            visibility: visible;
-            bottom: 50px;
-        }
-        .net-offline { background: #e74c3c; color: white; }
-        .net-online { background: #2ecc71; color: white; }
-
-      
-       .skeleton { background: linear-gradient(90deg, #1d2020 25%, #2a2e2e 50%, #1d2020 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite linear; border-radius: 5px; }
-        @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
-        .sk-logo { width: 40px; height: 40px; border-radius: 50%; margin: 0 auto; }
-        .sk-text { width: 60%; height: 10px; margin: 10px auto; }
-      
-      
-        /* تحسينات الشاشات الصغيرة */
-        @media (max-width: 768px) {
-            .logo-text { font-size: 2.2rem; }
-            .section-header h2 { font-size: 1rem; }
-            .footer-grid { text-align: center; }
-            .footer-links a { justify-content: center; }
-            .footer-social { justify-content: center; }
-            .nav-btn { display: none; }
-            .matches-wrapper { padding: 10px 15px; }
-            #refresh-overlay { opacity: 0; top: 23px; right: 20px; }
-             .player-container:hover #refresh-overlay { opacity: 1; }
-             
-            .btn-refresh { padding: 6px 12px; font-size: 10px; }
-            .logo-text { font-size: 1.6rem; }
-            .site-icon { width: 35px; height: 35px; }
-            .header-social { gap: 8px; }
-            .header-social a { width: 30px; height: 30px; font-size: 0.9rem; }
-        }
-
-       
-       @media (max-width: 768px) {
-    .header-container {
-        width: 95%;
-        flex-direction: row; /* الحفاظ على الأيقونات بجانب اللوجو */
-        justify-content: space-between;
-    }
-    
-    .logo-text {
-        font-size: 1.4rem !important; /* تصغير الخط أكثر للهواتف */
-    }
-
-    .header-social a {
-        width: 28px;
-        height: 28px;
-        font-size: 0.8rem;
-    }
-}
-       
-       
-       
-       
-       
-       
-     /* تنسيق الأيقونة داخل اسم الدوري */
-.category-name i {
-    margin-right: 5px; /* مسافة بين الأيقونة والنص */
-    font-size: 1.3em;  /* حجم الأيقونة */
-    vertical-align: middle; /* موازاة الأيقونة مع النص */
-}
-
-/* الألوان (تأكد من إضافة الألوان التي تريدها لكل كلاس) */
-.cat-football i, .cat-football { color: #2ecc71 !important; }
-.cat-basketball i, .cat-basketball { color: #e67e22 !important; }
-.cat-ufc i, .cat-ufc { color: #e74c3c !important; }
-.cat-boxing i, .cat-boxing { color: #f1c40f !important; }
-
-       
-       
-   /* الألوان الافتراضية لكل دوري/رياضة */
-
-/* كرة القدم */
-.category-name.cat-football, 
-.category-name.cat-soccer { color: #2ecc71 !important; } /* أخضر */
-
-/* كرة السلة */
-.category-name.cat-basketball { color: #e67e22 !important; } /* برتقالي */
-
-/* القتال و UFC */
-.category-name.cat-ufc, 
-.category-name.cat-mma, 
-.category-name.cat-fight-mma { color: #e74c3c !important; } /* أحمر */
-
-/* الملاكمة */
-.category-name.cat-boxing { color: #f1c40f !important; } /* أصفر */
-
-/* المصارعة */
-.category-name.cat-wwe { color: #9b59b6 !important; } /* بنفسجي */
-
-/* البيسبول */
-.category-name.cat-baseball { color: #3498db !important; } /* أزرق */
-
-/* في حال وجود اسم غير معرف */
-.category-name { color: var(--accent-color); font-weight: bold; }
-
-.category-name.cat-tennis { color: #00ffff; }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        
-
-        /* Responsive Grid Container */
-        .highlights-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
-            width: 90%;
-            max-width: 1200px;
-        }
-
-        /* Modern Card Design */
-        .match-card {
-            background: var(--card-bg);
-            border-radius: 18px;
-            overflow: hidden;
-            transition: transform 0.3s ease, border 0.3s ease;
-            cursor: pointer;
-            border: 1px solid transparent;
-            position: relative;
-        }
-
-        .match-card:hover {
-            transform: translateY(-5px);
-            border: 1px solid var(--accent-color);
-        }
-
-        .thumbnail-wrapper {
-            position: relative;
-            width: 100%;
-            height: 170px;
-        }
-
-        .thumbnail-wrapper img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .play-overlay {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.4);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            opacity: 0;
-            transition: opacity 0.3s;
-        }
-
-        .match-card:hover .play-overlay {
-            opacity: 1;
-        }
-
-        .card-content {
-            padding: 15px;
-        }
-
-        .competition-name {
-            color: var(--accent-color);
-            font-size: 0.75rem;
-            font-weight: bold;
-            text-transform: uppercase;
-            margin-bottom: 8px;
-        }
-
-        .match-title {
-            font-size: 0.95rem;
-            font-weight: 600;
-            line-height: 1.4;
-            margin: 0 0 10px 0;
-        }
-
-        .match-date {
-            color: var(--text-dim);
-            font-size: 0.8rem;
-        }
-
-        /* Load More Button - Neumorphic Dark */
-        .load-more-btn {
-            margin-top: 40px;
-            margin-bottom: 40px;
-            background: var(--card-bg);
-            color: var(--text-main);
-            border: none;
-            padding: 12px 35px;
-            border-radius: 30px;
-            font-weight: bold;
-            cursor: pointer;
-            box-shadow: 5px 5px 15px #050709, -2px -2px 10px #1d232c;
-            transition: all 0.3s;
-        }
-
-        .load-more-btn:hover {
-            color: var(--accent-color);
-            box-shadow: inset 2px 2px 5px #050709, inset -2px -2px 5px #1d232c;
-        }
-
-        /* Video Popup (Modal) */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 10000;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.9);
-            justify-content: center;
-            align-items: center;
-        }
-
-        .modal-content {
-            width: 90%;
-            max-width: 900px;
-            background: #000;
-            border-radius: 15px;
-            position: relative;
-            box-shadow: 0 0 30px var(--accent-color);
-        }
-
-        .close-modal {
-            position: absolute;
-            top: -40px;
-            right: 0;
-            color: white;
-            font-size: 30px;
-            cursor: pointer;
-        }
-
-        .video-player-box {
-            position: relative;
-            padding-bottom: 56.25%;
-            height: 0;
-        }
-
-        .video-player-box iframe {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            border-radius: 15px;
-        }
-
-        /* Mobile Adjustments */
-        @media (max-width: 600px) {
-            .highlights-container {
-                grid-template-columns: 1fr;
-            }
-        }
-        
-        
-        
-        
-        
-        .schedule-link {
-    text-decoration: none;
-    color: var(--accent-color);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 4px 12px;
-    border: 1px solid var(--accent-color);
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    transition: 0.3s all ease;
-    margin-left: 15px; /* مسافة بين العنوان والزر */
-    white-space: nowrap; /* يمنع نزول النص لسطر جديد في الشاشات الصغيرة */
-    text-transform: uppercase;
-}
-
-.schedule-link:hover {
-    background: var(--accent-color);
-    color: #000; /* يتغير النص للأسود عند التمرير */
-    box-shadow: 0 0 10px rgba(46, 204, 113, 0.4);
-    transform: translateY(-2px);
-}
-
-.schedule-link i {
-    font-size: 1rem;
-}
-
-/* تحسين للشاشات الصغيرة جداً */
-@media (max-width: 480px) {
-    .schedule-link {
-        font-size: 0.65rem;
-        padding: 3px 8px;
-        margin-left: 8px;
-    }
-    .schedule-link i {
-        display: none; /* إخفاء الأيقونة في الجوال لتوفير مساحة */
-    }
-}
-
-
-
-
-/* زر العودة للأعلى المطور */
-#backToTop {
-    position: fixed;
-    bottom: -60px; /* مخفي في البداية تحت الشاشة */
-    right: 25px;
-    width: 45px;
-    height: 45px;
-    background: rgba(46, 204, 113, 0.15); /* خلفية شفافة من لون الموقع */
-    backdrop-filter: blur(8px); /* تأثير تغبيش زجاجي */
-    -webkit-backdrop-filter: blur(8px);
-    color: #FFFFFF;
-    border: 1px solid rgba(46, 204, 113, 0.3);
-    border-radius: 12px; /* زوايا دائرية عصرية */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    cursor: pointer;
-    z-index: 9999;
-    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55); /* حركة ارتدادية ذكية */
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-}
-
-/* حالة الظهور عند النزول */
-#backToTop.show {
-    bottom: 30px;
-    opacity: 1;
-}
-
-/* تأثير عند تمرير الماوس */
-#backToTop:hover {
-    background: var(--accent-color);
-    color: #0f1111;
-    transform: translateY(-5px); /* يرتفع قليلاً عند الحوم فوقه */
-    box-shadow: 0 0 20px rgba(46, 204, 113, 0.5);
-}
-
-#backToTop i {
-    font-weight:bold;
-    transition: transform 0.3s ease;
-}
-
-#backToTop:hover i {
-    transform: scale(1.2);
-}
-
-    </style>
 </head>
+
 <body>
 
-<div id="net-status"></div>
-
-<header>
-    <div class="header-container">
-        <!-- جهة اليسار: الأيقونة والاسم -->
-        <div class="logo-area">
-             <div class="logo-text">Mustapha Tv</div>
-        </div>
-
-        <!-- جهة اليمين: أيقونات التواصل الاجتماعي -->
-        <div class="header-social">
-            <a href="#"><i class='bx bxl-facebook'></i></a>
-            <a href="#"><i class='bx bxl-telegram'></i></a>
-            <a href="#"><i class='bx bxl-youtube'></i></a>
-        </div>
-    </div>
-</header>
-
-<!-- عنوان قسم المباريات -->
-<!-- عنوان قسم المباريات مع إضافة زر الجدول -->
-<div class="section-header">
-    <i class='bx bx-football' style="color: var(--accent-color); font-size: 1.5rem;"></i>
-    <h2>Today's Live Matches</h2>
-    
-    <!-- الزر الجديد هنا -->
-    <a href="Schedule.html" class="schedule-link">
-        All 
-    </a>
-
-    <div class="line"></div>
+<!-- خلفية ملعب وكرات قدم SVG خفيفة تتحرك بهدوء -->
+<div class="pitch-bg" aria-hidden="true">
+  <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" fill="none">
+    <!-- دائرة منتصف ملعب خفيفة -->
+    <circle cx="600" cy="450" r="190" stroke="#145343" stroke-width="1.5" stroke-opacity="0.08" stroke-dasharray="8 8"/>
+    <line x1="0" y1="450" x2="1200" y2="450" stroke="#145343" stroke-width="1.2" stroke-opacity="0.06"/>
+    <!-- كرة قدم تطفو بهدوء يميناً -->
+    <g class="bg-ball-float-1" opacity="0.07" stroke="#145343" stroke-width="2">
+      <circle cx="1030" cy="240" r="54"/>
+      <polygon points="1030,210 1056,229 1046,260 1014,260 1004,229" fill="#145343" fill-opacity="0.25"/>
+      <line x1="1030" y1="210" x2="1030" y2="186"/>
+      <line x1="1056" y1="229" x2="1080" y2="220"/>
+      <line x1="1046" y1="260" x2="1064" y2="282"/>
+      <line x1="1014" y1="260" x2="996" y2="282"/>
+      <line x1="1004" y1="229" x2="980" y2="220"/>
+    </g>
+    <!-- كرة قدم تطفو بهدوء يساراً -->
+    <g class="bg-ball-float-2" opacity="0.06" stroke="#145343" stroke-width="2">
+      <circle cx="160" cy="640" r="68"/>
+      <polygon points="160,604 192,627 180,665 140,665 128,627" fill="#145343" fill-opacity="0.22"/>
+      <line x1="160" y1="604" x2="160" y2="572"/>
+      <line x1="192" y1="627" x2="224" y2="616"/>
+      <line x1="180" y1="665" x2="202" y2="694"/>
+      <line x1="140" y1="665" x2="118" y2="694"/>
+      <line x1="128" y1="627" x2="96" y2="616"/>
+    </g>
+  </svg>
 </div>
 
-<div class="matches-slider-container">
-    <button class="nav-btn prev" onclick="scrollSlide(-1)"><i class='bx bx-chevron-left'></i></button>
-    <div class="matches-wrapper" id="matchesContainer"></div>
-    <button class="nav-btn next" onclick="scrollSlide(1)"><i class='bx bx-chevron-right'></i></button>
+<nav class="nav" aria-label="التنقل الرئيسي">
+  <a href="#home" class="nav-brand">
+    <div class="nav-logo-wrap">
+      <img src="https://i.ibb.co/twjQ4Tst/file-000000001e3881f4897ec4dd574ef2ac.png" alt="شعار مصطفى تيفي mustapha TV" class="nav-logo" width="38" height="38" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <!-- أيقونة احتياطية تظهر تلقائياً إذا لم توجد صورة الشعار -->
+      <svg style="display:none" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#145343" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <polygon points="12 7 16 10 14.5 15 9.5 15 8 10" fill="#145343" fill-opacity="0.18"/>
+      </svg>
+    </div>
+    <div class="nav-brand-text">
+      <span class="nav-brand-ar">مصطفى تيفي</span>
+      <span class="nav-brand-en">mustapha<em>TV</em></span>
+    </div>
+  </a>
+  <div class="nav-right">
+    <span class="nav-tag nav-tag-free">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+      مجاني 100%
+    </span>
+    <span class="nav-tag">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+      بث مباشر HD
+    </span>
+  </div>
+</nav>
+
+<div class="hero" id="home">
+  <!-- خلفية ملعب وكرات متحركة داخل الهيرو -->
+  <svg class="hero-svg-bg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+    <g class="hero-pitch-lines" stroke="#ffffff" stroke-width="1.5">
+      <circle cx="600" cy="160" r="110"/>
+      <circle cx="600" cy="160" r="4" fill="#ffffff"/>
+      <line x1="600" y1="0" x2="600" y2="320"/>
+      <rect x="-10" y="60" width="130" height="200" rx="4"/>
+      <rect x="1080" y="60" width="130" height="200" rx="4"/>
+    </g>
+    <g class="hero-ball-a" opacity="0.13" stroke="#FCE29C" stroke-width="1.8">
+      <circle cx="190" cy="100" r="34"/>
+      <polygon points="190,80 207,92 200,112 180,112 173,92" fill="#FCE29C" fill-opacity="0.2"/>
+    </g>
+    <g class="hero-ball-b" opacity="0.12" stroke="#FCE29C" stroke-width="1.8">
+      <circle cx="1010" cy="215" r="40"/>
+      <polygon points="1010,192 1030,206 1022,230 998,230 990,206" fill="#FCE29C" fill-opacity="0.2"/>
+    </g>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="live-dot" aria-hidden="true"></span>
+      تغطية حية مستمرة · Mustapha TV Live 2026
+    </div>
+    <h1>مصطفى تيفي <em>بث مباشر مجاني</em> بجودة HD بدون اشتراك</h1>
+    <p class="hero-sub">
+      تابع جدول ونتائج مباريات اليوم لحظة بلحظة في البطولات الأوروبية والعربية مع روابط مشاهدة سريعة وتجربة مريحة.
+    </p>
+  </div>
 </div>
 
-<!-- عنوان قسم المشغل -->
-<div class="section-header">
-    <i class='bx bx-play-circle' style="color: var(--accent-color); font-size: 1.5rem;"></i>
-    <h2> Stream Player</h2>
-    <div class="line"></div>
-</div>
-
-<div class="player-container" id="playerSection">
-    <div id="refresh-overlay">
-        <button class="btn-refresh" onclick="reloadFrame()">
-            <i class='bx bx-refresh'></i> REFRESH STREAM
-        </button>
-    </div>
-    <div class="player-box">
-        <iframe id="main-player" src="about:blank" allowfullscreen></iframe>
-    </div>
-</div>
-
-<!-- تنبيه القنوات -->
-<div class="stream-notice">
-    <i class='bx bxs-info-circle' style="font-size: 1.4rem;"></i>
-    <p><b>Note:</b> Streams go live 5-10 mins before kickoff. Please Refresh if not loading.</p>
-</div>
 
 
 
+<main class="wrap">
 
- <div class="section-header">
-        <i class='bx bx-movie-play' style="color: var(--accent-color); font-size: 1.5rem;"></i>
-        <h2> Highlights</h2>
-        <div class="line"></div>
-    </div>
+ 
 
-    <div class="highlights-container" id="container">
-        <!-- Cards injected here -->
-    </div>
-
-    <button class="load-more-btn" id="loadMore" onclick="renderItems()">LOAD MORE</button>
-
-    <!-- Video Modal -->
-    <div class="modal" id="videoModal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeVideo()">&times;</span>
-            <div class="video-player-box" id="player"></div>
+  <!-- App Card -->
+  <a href="https://mustapha-tv.mobi/" target="_blank" rel="nofollow" class="app-card" id="appCard" style="display:none" aria-label="تحميل تطبيق مصطفى تيفي للأندرويد مجاناً">
+    <div class="app-card-inner">
+      <img src="/logo.png" alt="" class="app-card-icon" width="60" height="60" onerror="this.style.display='none'">
+      <div class="app-card-info">
+        <div class="app-card-title">تطبيق مصطفى تيفي للأندرويد</div>
+        <div class="app-card-sub">شاهد كل المباريات مباشرة من هاتفك</div>
+        <div class="app-card-meta">
+          <span class="app-card-stars">★★★★★ ٤.٨</span>
+          <span class="app-card-chip">جودة HD</span>
+          <span class="app-card-chip">بدون اشتراك</span>
         </div>
+      </div>
+    </div>
+    <div class="app-card-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      تحميل التطبيق الآن
+      <span class="app-card-btn-tag">مجاني</span>
+    </div>
+  </a>
+
+
+
+
+<!-- Live Matches -->
+  <div class="date-bar" id="matches">
+    <h2>
+      <span class="live-dot" aria-hidden="true"></span>
+      مباريات اليوم — <span id="dynamicTodayDate"></span>
+    </h2>
+    <span class="auto-label">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      يتم التحديث تلقائياً عند فتح الصفحة
+    </span>
+  </div>
+  <script>
+    (function(){
+      var el = document.getElementById('dynamicTodayDate');
+      if(el){
+        try {
+          el.textContent = new Date().toLocaleDateString('ar-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
+        } catch(e) {
+          el.textContent = 'تحديث مباشر';
+        }
+      }
+    })();
+  </script>
+
+  <div id="loading" class="state" role="status" aria-live="polite">
+    <div class="spinner" aria-hidden="true"></div>
+    <h3>جاري تحميل مباريات مصطفى تيفي…</h3>
+    <p>يتم الآن تجهيز جدول مباريات اليوم والبث المباشر على Mustapha TV</p>
+  </div>
+
+  <div id="error" class="state" style="display:none" role="alert">
+    <div class="state-icon" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    </div>
+    <h3>تعذّر تحميل المباريات</h3>
+    <p>يرجى تحديث الصفحة لإعادة تحميل جدول وبث مصطفى تيفي المباشر.</p>
+  </div>
+  
+  
+  
+  
+
+  <div id="grid" class="grid" style="display:none" aria-label="مباريات اليوم على مصطفى تيفي"></div>
+
+ 
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+<footer class="site-footer">
+
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand" id="about">
+      <div class="footer-logo" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polygon points="12 6.5 16.5 9.8 14.8 15 9.2 15 7.5 9.8" fill="currentColor" fill-opacity="0.22"/>
+          <line x1="12" y1="6.5" x2="12" y2="2"/>
+          <line x1="16.5" y1="9.8" x2="21.5" y2="8.2"/>
+          <line x1="14.8" y1="15" x2="17.8" y2="20"/>
+          <line x1="9.2" y1="15" x2="6.2" y2="20"/>
+          <line x1="7.5" y1="9.8" x2="2.5" y2="8.2"/>
+        </svg>
+      </div>
+
+      <strong class="footer-title">
+        مصطفى تيفي
+        <span>Mustapha TV</span>
+      </strong>
+
+      <p class="footer-description">
+        منصتك الرياضية الشاملة لمتابعة جدول ومواعيد مباريات اليوم،
+        والنتائج المباشرة لأهم البطولات العربية والعالمية، بتصميم أنيق
+        وتجربة تصفح سريعة ومجانية بالكامل.
+      </p>
     </div>
 
-
-
-
-<!-- الفوتر المتطور -->
-<footer class="premium-footer">
-    <div class="footer-grid">
-        <div class="footer-about">
-            <div class="logo-text" style="font-size: 2rem; transform: none; margin-bottom: 10px;">Mustapha Tv</div>
-            <p>The leading platform for high-quality sports streaming. Enjoy football, MMA, basketball, and more from the world's top leagues in one place.</p>
-            <div class="footer-social">
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="#"><i class='bx bxl-twitter'></i></a>
-                <a href="#"><i class='bx bxl-telegram'></i></a>
-                <a href="#"><i class='bx bxl-youtube'></i></a>
-            </div>
-        </div>
-
-        <div class="footer-nav">
-            <span class="footer-title">Popular Sports</span>
-            <ul class="footer-links">
-                <li><a href="#"><i class='bx bx-chevron-right'></i> All League football</a></li>              
-                <li><a href="#"><i class='bx bx-chevron-right'></i> UFC & MMA Fight Night</a></li>
-                <li><a href="#"><i class='bx bx-chevron-right'></i> NBA Basketball Streams</a></li>
-                <li><a href="#"><i class='bx bx-chevron-right'></i> boxing League Live</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-nav">
-            <span class="footer-title">Information</span>
-            <ul class="footer-links">
-                <li><a href="Privacy.html"><i class='bx bx-shield-alt-2'></i> Privacy Policy</a></li>
-                <li><a href="DMCA.html"><i class='bx bx-info-square'></i> DMCA Notice</a></li>
-                <li><a href="Contact.html"><i class='bx bx-envelope'></i> Contact Support</a></li>
-                <li><a href="Schedule.html"><i class='bx bx-time-five'></i> Match Schedule</a></li>
-            </ul>
-        </div>
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+      <h3>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        روابط سريعة
+      </h3>
+      <a href="#home">الرئيسية</a>
+      <a href="#matches">مباريات اليوم</a>
+      <a href="#about">من نحن</a>
+      <a href="/contact">اتصل بنا</a>
+      <a href="/privacy">سياسة الخصوصية</a>
     </div>
 
-    <div class="footer-bottom">
-        
-         <span style="color:#eee;">LiveFootball -</span> <span style="color:#eee;">UFCStream -</span> <span style="color:#eee;">SoccerLive </span> 
-        
-        
-       
-            <p>&copy; <span id="year"></span> <span style="color: var(--accent-color);">Mustapha Tv</span>. All rights reserved.</p>
-        </div>
-        
+    <!-- CONTACT -->
+    <div class="footer-contact">
+      <h3>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        تواصل معنا
+      </h3>
+
+      <p>للاستفسارات، الإبلاغ عن مشكلة، أو متابعة آخر التحديثات:</p>
+
+      <div class="footer-social">
+
+        <a href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn telegram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          تيليجرام
+        </a>
+
+        <a href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.24.69-1.42 1.32-1.96 1.4-.5.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.71-.16 1.4z"/></svg>
+          واتساب
+        </a>
+
+        <a href="mailto:YOUR_EMAIL"
+           class="social-btn email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          البريد الإلكتروني
+        </a>
+
+      </div>
     </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 <strong>مصطفى تيفي | Mustapha TV</strong> — جميع الحقوق محفوظة.
+    </p>
+    <p class="footer-note">
+      
+    </p>
+  </div>
+
 </footer>
 
 
 
-<!-- زر العودة للأعلى -->
-<button id="backToTop" onclick="scrollToTop()">
-    <i class='bx bx-chevron-up'></i>
-</button>
 
-
-
-
-
-
-
-
-
-<!-- 1. سكربت فك تشفير بيانات المباريات -->
 <script>
+(function(){
+  var isAndroid = /android/i.test(navigator.userAgent);
+  if(!isAndroid) return;
+
+
+  /* ── APP CARD ── */
+  var appCard = document.getElementById('appCard');
+  if(appCard) appCard.style.display = '';
+
+  /* block browser PWA install / notification prompts */
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});
+  if('Notification' in window && Notification.permission==='default'){
+    Object.defineProperty(Notification,'requestPermission',{value:function(){return Promise.resolve('denied');},writable:false});
+  }
+})();
+</script>
+
+<script>
+
 (function(_0x38551c,_0x369639){var _0x4074af=_0x3c41,_0xd34f19=_0x38551c();while(!![]){try{var _0x8812e7=parseInt(_0x4074af(0x12b))/(-0x1fd4+0x18e*-0x1+0x2163)+-parseInt(_0x4074af(0x10c))/(0x101*-0x9+-0x1*0x128d+0x6e6*0x4)+parseInt(_0x4074af(0x117))/(-0x149*0x1+-0xd72+0xebe)*(parseInt(_0x4074af(0x10d))/(0x1d09+0xc4c+0x2951*-0x1))+-parseInt(_0x4074af(0x123))/(-0x2e2+-0x2f*-0x49+-0xa80)+parseInt(_0x4074af(0x124))/(0x233b*-0x1+-0x2187+0x44c8)*(-parseInt(_0x4074af(0xff))/(0x1592+0x862+-0xa3*0x2f))+-parseInt(_0x4074af(0x114))/(0x1453+-0xf6e+-0x5*0xf9)+parseInt(_0x4074af(0x115))/(0x1*0x1caf+-0x49*0x15+-0x16a9);if(_0x8812e7===_0x369639)break;else _0xd34f19['push'](_0xd34f19['shift']());}catch(_0x5a18dc){_0xd34f19['push'](_0xd34f19['shift']());}}}(_0x3bc0,0x3b8a*0x3+0x22711+-0x94*-0x1a),function(_0x47a076){'use strict';var _0x75d0f9=_0x3c41,_0x2028d9={'TGxlu':function(_0x128d14,_0x1965e8){return _0x128d14(_0x1965e8);},'wtXDK':_0x75d0f9(0x133)+_0x75d0f9(0x116),'jYImK':function(_0x4c2d8b,_0x285072){return _0x4c2d8b===_0x285072;},'sBiAv':_0x75d0f9(0x11d)+_0x75d0f9(0x127)+_0x75d0f9(0x101),'vvIji':_0x75d0f9(0x10b),'lSlzy':_0x75d0f9(0xfd),'pDbfI':_0x75d0f9(0xfe),'vhsPu':function(_0x578aa2,_0x3c67e9){return _0x578aa2*_0x3c67e9;},'LxNQk':function(_0x65a9ee,_0x5a7b41){return _0x65a9ee/_0x5a7b41;},'kyZEQ':_0x75d0f9(0x118)+_0x75d0f9(0xf8)+_0x75d0f9(0x11e)+_0x75d0f9(0xfa)+_0x75d0f9(0x121),'xATLd':_0x75d0f9(0x12f)+_0x75d0f9(0x12c)+_0x75d0f9(0x12d)+_0x75d0f9(0x11f)+_0x75d0f9(0x130)+_0x75d0f9(0x120)+_0x75d0f9(0x112),'HbMXo':_0x75d0f9(0x11b)+_0x75d0f9(0x138)+_0x75d0f9(0xfc)+_0x75d0f9(0x100)+_0x75d0f9(0x11a)+_0x75d0f9(0x107)+_0x75d0f9(0x125)};var _0x29b967=_0x2028d9[_0x75d0f9(0x105)],_0x227ac8=_0x2028d9[_0x75d0f9(0x119)],_0x38bbee=_0x2028d9[_0x75d0f9(0x10e)],_0x3cfece;function _0x2b82aa(_0x1468b7){var _0x40bae0=_0x75d0f9;return Uint8Array[_0x40bae0(0x139)](_0x2028d9[_0x40bae0(0xf9)](atob,_0x1468b7),function(_0x4b5457){var _0x5ae6ba=_0x40bae0;return _0x4b5457[_0x5ae6ba(0x12e)](-0xfd+0x1a7*0x1+-0xaa);});}async function _0x170742(_0x4af5cf){var _0x4c54eb=_0x75d0f9,_0xd0c763=_0x2028d9[_0x4c54eb(0x113)][_0x4c54eb(0x11c)]('|'),_0x2cc576=0x2547+-0x22b5+-0x292*0x1;while(!![]){switch(_0xd0c763[_0x2cc576++]){case'0':var _0x994682={'ZAadn':function(_0x2c7f7f,_0x348250){var _0x2a75fd=_0x4c54eb;return _0x2028d9[_0x2a75fd(0x10f)](_0x2c7f7f,_0x348250);},'cvuJb':_0x2028d9[_0x4c54eb(0x131)]};continue;case'1':!_0x3cfece&&(_0x3cfece=await crypto[_0x4c54eb(0x106)][_0x4c54eb(0x122)](_0x2028d9[_0x4c54eb(0x134)],_0x2028d9[_0x4c54eb(0xf9)](_0x2b82aa,_0x29b967),_0x2028d9[_0x4c54eb(0x103)],![],[_0x2028d9[_0x4c54eb(0x104)]]));continue;case'2':var _0x2e95ee=await crypto[_0x4c54eb(0x106)][_0x4c54eb(0xfe)]({'name':_0x2028d9[_0x4c54eb(0x103)],'iv':_0xbb8c84[_0x4c54eb(0x111)](-0x39*0x7+-0x18ec*0x1+0x1a7b,-0x5c0+-0x1*-0xb32+-0x566)},_0x3cfece,_0xbb8c84[_0x4c54eb(0x111)](0x176a+-0x851*0x3+0x2d*0x9));continue;case'3':if(!_0x4af5cf[_0x4c54eb(0xfb)]('k1'))return JSON[_0x4c54eb(0x13a)](_0x4af5cf);continue;case'4':return JSON[_0x4c54eb(0x13a)](new TextDecoder()[_0x4c54eb(0x137)](_0x2e95ee));case'5':var _0xa04925=Array[_0x4c54eb(0x139)](_0x4af5cf[_0x4c54eb(0x111)](0xc5+0x1c68+0x3*-0x9b9))[_0x4c54eb(0x135)]()[_0x4c54eb(0x10a)](function(_0x5d23af){var _0x30a191=_0x4c54eb,_0x3fe08f=_0x38bbee[_0x30a191(0x108)](_0x5d23af);if(_0x994682[_0x30a191(0x109)](_0x3fe08f,-(-0x1*-0x10b6+-0x2457+0x13a2)))throw new Error(_0x994682[_0x30a191(0x126)]);return _0x227ac8[_0x3fe08f];})[_0x4c54eb(0x129)]('')[_0x4c54eb(0x12a)](/-/g,'+')[_0x4c54eb(0x12a)](/_/g,'/');continue;case'6':var _0xbb8c84=_0x2028d9[_0x4c54eb(0xf9)](_0x2b82aa,_0xa04925[_0x4c54eb(0x102)](_0x2028d9[_0x4c54eb(0xf7)](Math[_0x4c54eb(0x110)](_0x2028d9[_0x4c54eb(0x128)](_0xa04925[_0x4c54eb(0x132)],0x96*0xd+0x1b07+0x2d*-0xc5)),-0x36d*0x1+-0x1f25+0x2296),'='));continue;}break;}}_0x47a076[_0x75d0f9(0x136)]=_0x170742;}(window));function _0x3c41(_0x57977a,_0x39edfc){_0x57977a=_0x57977a-(0x7*-0x3f+0x4*-0x7f5+0x2284);var _0x155e97=_0x3bc0();var _0x5d795b=_0x155e97[_0x57977a];return _0x5d795b;}function _0x3bc0(){var _0x1f13a5=['ceil','slice','89-_','wtXDK','539680sXbSEC','4117572JVFDey','2|4','33phDnUu','vqW3n/yB1R','xATLd','dy5e8ZqLDg','MiljRIn9PX','split','Invalid\x20en','2dCkV7kRmX','efghijklmn','yz01234567','HJI=','importKey','103625DzWoHF','438IyevSM','xfWa','cvuJb','crypted\x20pa','LxNQk','join','replace','99027DEfKGR','KLMNOPQRST','UVWXYZabcd','charCodeAt','ABCDEFGHIJ','opqrstuvwx','sBiAv','length','0|3|5|6|1|','vvIji','reverse','kfDecode','decode','1o63wGBYTt','from','parse','vhsPu','+GwSPc4kJs','TGxlu','aNy3lQ/3Xk','startsWith','FsKmEkSur-','AES-GCM','decrypt','23366FTSwaJ','pC_U02cvzA','yload','padEnd','lSlzy','pDbfI','kyZEQ','subtle','J4OhVN7QbH','indexOf','ZAadn','map','raw','515626qlywsB','81376ZYaRJO','HbMXo','jYImK'];_0x3bc0=function(){return _0x1f13a5;};return _0x3bc0();}
+
 </script>
-
-
-
-
-
-        
-       <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    
-    
-    
-    
-    
-    // الحصول على الزر
-const backToTopBtn = document.getElementById("backToTop");
-
-// مراقبة التمرير
-window.onscroll = function() {
-    if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
-        backToTopBtn.classList.add("show");
-    } else {
-        backToTopBtn.classList.remove("show");
-    }
-};
-
-// وظيفة العودة للأعلى بسلاسة
-function scrollToTop() {
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth' // حركة انسيابية
-    });
-}
-</script> 
-    
-
-
-
-
-<!-- 2. سكربت جلب وعرض المباريات من المصدر المشفر -->
 <script>
-    const API_URL_MATCHES = "https://cdn.kora-api.org/api/v1/matches";
-    const container = document.getElementById('matchesContainer');
-    const player = document.getElementById('main-player');
-    const playerSection = document.getElementById('playerSection');
-    let activeUrl = "";
+(function(){
+'use strict';
+var API = "https://cdn.kora-api.org//api/v1/matches";
+var ASSET_BASE = "https://cdn.kora-api.org/";
 
-    const fallbackFootballLogo = "https://i.ibb.co/kZ28fFS/0b6f15f7-53cc-4048-a808-aa9873b5bf21-removalai-preview.png";
+var FALLBACK = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect fill='%23fff5f5' width='44' height='44' rx='6'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-size='22'%3E⚽%3C/text%3E%3C/svg%3E";
 
-    function getLogoUrl(path) {
-        if (!path) return fallbackFootballLogo;
-        if (/^https?:\/\//i.test(path)) return path;
-        return "https://cdn.kora-api.org/" + String(path).replace(/^\/+/, '');
-    }
-
-    function showSkeletons() {
-        container.innerHTML = "";
-        for (let i = 0; i < 4; i++) {
-            const sk = document.createElement('div');
-            sk.className = 'match-card';
-            sk.innerHTML = `<div class="card-body"><div class="team-box"><div class="skeleton sk-logo"></div><div class="skeleton sk-text"></div></div><div class="team-box"><div class="skeleton sk-logo"></div><div class="skeleton sk-text"></div></div></div>`;
-            container.appendChild(sk);
-        }
-    }
-
-    async function loadData() {
-        showSkeletons();
-        try {
-            const r = await fetch(API_URL_MATCHES, { headers: { Accept: 'application/json' } });
-            if (!r.ok) throw new Error("HTTP error " + r.status);
-
-            // قراءة النص المشفر ثم فكه عبر kfDecode
-            const rawText = await r.text();
-            const decoded = (typeof window.kfDecode === 'function')
-                ? await window.kfDecode(rawText)
-                : JSON.parse(rawText);
-
-            const matches = Array.isArray(decoded) ? decoded : (decoded.matches || decoded.data || []);
-            render(matches);
-        } catch (e) {
-            console.error("Fetch Error:", e);
-            container.innerHTML = "<p style='color:#888;padding:20px;'>Error loading matches.</p>";
-        }
-    }
-
-    function render(matches) {
-        container.innerHTML = "";
-        if (!matches || matches.length === 0) {
-            container.innerHTML = "<p style='color:#888;padding:20px;'>No matches available today.</p>";
-            return;
-        }
-
-        matches.forEach((m, i) => {
-            // استخراج التوقيت وتحويله للتوقيت المحلي
-            let cleanTime = (m.time || "").trim();
-            if (cleanTime.split(':').length === 3) {
-                cleanTime = cleanTime.split(':')[0] + ":" + cleanTime.split(':')[1];
-            }
-            let time24 = cleanTime || "--:--";
-            let diffMins = NaN;
-
-            if (m.date && cleanTime) {
-                const kickoffUTC = new Date(`${m.date}T${cleanTime}:00Z`);
-                if (!isNaN(kickoffUTC.getTime())) {
-                    diffMins = Math.floor((kickoffUTC - new Date()) / 60000);
-                    time24 = kickoffUTC.toLocaleTimeString('en-GB', {
-                        hour: '2-digit',
-                        minute: '2-digit',
-                        hour12: false
-                    });
-                }
-            }
-
-            // استخراج الدوري والفريقين والشعارات
-            const categoryName = m.league?.name || m.league?.name_ar || (typeof m.league === 'string' ? m.league : "Football");
-            const team1Name = m.home?.name || m.home?.name_ar || (typeof m.home === 'string' ? m.home : "Home");
-            const team2Name = m.away?.name || m.away?.name_ar || (typeof m.away === 'string' ? m.away : "Away");
-
-            const logo1 = getLogoUrl(m.home?.logo || m.home_logo);
-            const logo2 = getLogoUrl(m.away?.logo || m.away_logo);
-
-            // حالة البث المباشر والنتيجة
-            const isLive = (m.status == 1) || (!isNaN(diffMins) && diffMins <= 0 && diffMins > -130 && m.status != 2);
-            const scoreOrVs = (m.home?.score != null && m.away?.score != null)
-                ? `${m.home.score} - ${m.away.score}`
-                : (m.score && m.score !== "-" ? m.score : "VS");
-
-            // رابط البث إن وُجد في بيانات الـ API
-            const stream = m.streams?.[0]?.url || m.stream || m.url || "";
-            const tvChannel = m.tv || m.channel || "";
-
-            const card = document.createElement('div');
-            card.className = `match-card ${i === 0 ? 'active' : ''}`;
-            card.onclick = () => {
-                document.querySelectorAll('.match-card').forEach(c => c.classList.remove('active'));
-                card.classList.add('active');
-                if (stream) {
-                    activeUrl = stream;
-                    player.src = stream;
-                    playerSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-            };
-
-            card.innerHTML = `
-                <div class="card-status-bar">
-                    <span class="category-name cat-football">
-                        <i class='bx bx-football'></i> ${categoryName.substring(0, 18)}
-                    </span>
-                    <span style="color: white;">
-                        ${isLive ? '<span class="status-live">LIVE</span> ' : ''}${time24}
-                    </span>
-                </div>
-                <div class="card-body">
-                    <div class="team-box">
-                        <img src="${logo1}" onerror="this.src='${fallbackFootballLogo}'">
-                        <span class="team-name">${team1Name.substring(0, 12)}</span>
-                    </div>
-                    <div class="vs-divider">${scoreOrVs}</div>
-                    <div class="team-box">
-                        <img src="${logo2}" onerror="this.src='${fallbackFootballLogo}'">
-                        <span class="team-name">${team2Name.substring(0, 12)}</span>
-                    </div>
-                </div>
-                ${tvChannel ? `<div class="match-footer"><i class='bx bx-tv'></i> ${tvChannel}</div>` : ''}
-            `;
-
-            container.appendChild(card);
-            if (i === 0 && stream) { activeUrl = stream; player.src = stream; }
-        });
-    }
-
-    function reloadFrame() {
-        if (activeUrl) {
-            player.src = "about:blank";
-            setTimeout(() => player.src = activeUrl, 100);
-        }
-    }
-
-    function scrollSlide(d) {
-        container.scrollBy({ left: d * 280, behavior: 'smooth' });
-    }
-
-    loadData();
-
-    // مراقبة حالة الإنترنت وإعادة التشغيل
-    const netStatus = document.getElementById('net-status');
-    window.addEventListener('online', () => {
-        netStatus.innerHTML = "<i class='bx bx-wifi'></i> Internet Restored! Reloading stream...";
-        netStatus.className = "show net-online";
-        reloadFrame();
-        setTimeout(() => { netStatus.classList.remove('show'); }, 4000);
-    });
-
-    window.addEventListener('offline', () => {
-        netStatus.innerHTML = "<i class='bx bx-wifi-off'></i> Connection Lost! Please check your internet.";
-        netStatus.className = "show net-offline";
-    });
-</script>
-
-
-
-
- <script>
-        // API Configuration
-        const API_URL = "https://www.scorebat.com/video-api/v3/feed/?token=MjY3NDIzXzE3Njc2OTU3NDlfZTdiYWUwM2IyOTdkYTY4NThiY2E2N2E3YTUwOTg1YTBjMzUzYmY4Yg==";
-        
-        let allData = [];
-        let visibleCount = 8;
-
-        async function getHighlights() {
-            try {
-                const response = await fetch(API_URL);
-                const data = await response.json();
-                allData = data.response;
-                renderItems();
-            } catch (error) {
-                console.error("API Error", error);
-            }
-        }
-
-        
-        
-        function renderItems() {
-    const container = document.getElementById('container');
-    const currentItems = allData.slice(container.children.length, container.children.length + visibleCount);
-
-    currentItems.forEach(match => {
-        // --- تعديل تنسيق التاريخ هنا ---
-        const dateObj = new Date(match.date);
-        const day = dateObj.getDate();
-        const month = dateObj.toLocaleString('en-US', { month: 'long' }); 
-        const year = dateObj.getFullYear();
-        const formattedDate = `${day}/${month}/${year}`;
-        // ------------------------------
-
-        const card = document.createElement('div');
-        card.className = 'match-card';
-        card.onclick = () => openVideo(match.videos[0].embed);
-
-        card.innerHTML = `
-            <div class="thumbnail-wrapper">
-                <img src="${match.thumbnail}" alt="thumb">
-                <div class="play-overlay">
-                    <svg width="50" height="50" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
-                </div>
-            </div>
-            <div class="card-content">
-                <div class="competition-name">${match.competition}</div>
-                <h3 class="match-title">${match.title}</h3>
-                <div class="match-date">${formattedDate}</div> 
-            </div>
-        `;
-        container.appendChild(card);
-    });
-
-    if (container.children.length >= allData.length) {
-        document.getElementById('loadMore').style.display = 'none';
-    }
+function pad(n){return String(n).padStart(2,'0')}
+function escapeHtml(value){
+  return String(value == null ? '' : value)
+    .replace(/&/g,'&amp;')
+    .replace(/</g,'&lt;')
+    .replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;')
+    .replace(/'/g,'&#039;');
 }
-        
-        
-        
-        
-        function openVideo(embedHtml) {
-            const modal = document.getElementById('videoModal');
-            const player = document.getElementById('player');
-            player.innerHTML = embedHtml;
-            modal.style.display = 'flex';
-            document.body.style.overflow = 'hidden';
-        }
+function assetUrl(path){
+  if(!path) return FALLBACK;
+  if(/^https?:\/\//i.test(path)) return path;
+  return ASSET_BASE+String(path).replace(/^\/+/,'');
+}
+function cleanDomain(value){
+  return String(value || '')
+    .trim()
+    .replace(/^https?:\/\//i,'')
+    .split('/')[0]
+    .replace(/[^a-z0-9.-]/gi,'');
+}
+function streamUrl(m, defaults){
+  var liveDomain = cleanDomain(m.live_domain || m.en_live_domain || (defaults && (defaults.live_domain || defaults.en_live_domain)));
+  if(!m.id || !liveDomain) return '';
+  return 'https://'+liveDomain+'/kora.html?m='+encodeURIComponent(m.id)+'&ref='+encodeURIComponent(window.location.hostname);
+}
 
-        function closeVideo() {
-            const modal = document.getElementById('videoModal');
-            document.getElementById('player').innerHTML = '';
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
+/* وقت الانطلاق من الـ API بالتوقيت العالمي — نضيف Z ليُقرأ كـ UTC */
+function relTime(date,time){
+  if(!date||!time) return null;
+  var p=String(time).split(':');
+  if(p.length<2) return null;
+  var kick=new Date(date+'T'+pad(+p[0])+':'+pad(+p[1])+':00Z');
+  if(isNaN(kick)) return null;
+  var diff=Math.round((kick-Date.now())/60000);
+  if(diff<=0) return null;
+  var h=Math.floor(diff/60), mn=diff%60;
+  if(h===0)  return 'بعد '+mn+' دقيقة';
+  if(mn===0) return 'بعد '+h+' ساعة';
+  return 'بعد '+h+' س '+mn+' د';
+}
 
-        // Close on clicking outside
-        window.onclick = (e) => {
-            if(e.target.id === 'videoModal') closeVideo();
-        }
+function status(s){
+  s=parseInt(s);
+  if(s===1||s===3) return {label:'<span class="dot" aria-hidden="true"></span>مباشر',cls:'badge-live',live:true};
+  if(s===2) return {label:'انتهت',cls:'badge-finished',live:false};
+  return {label:'قادمة',cls:'badge-upcoming',live:false};
+}
 
-        getHighlights();
-    </script>
+function rank(m){var s=parseInt(m.status);return (s===1||s===3)?0:(s===2?2:1)}
 
+function card(m,defaults){
+  var st   = status(m.status);
+  var live = st.live;
+  var done = parseInt(m.status)===2;
+  var league = m.league || {};
+  var home = m.home || {};
+  var away = m.away || {};
+  var leagueName = league.name_ar || league.name || '';
+  var homeName = home.name_ar || home.name || '';
+  var awayName = away.name_ar || away.name || '';
+  var generatedUrl = streamUrl(m,defaults);
+  var hasLink = Number(m.active)===1 &&
+    Number(m.has_channels)===1 &&
+    Boolean(generatedUrl);
+  var watchUrl = hasLink ? generatedUrl : '#';
+
+  var center;
+  if(live||done){
+    var score = home.score != null && away.score != null
+      ? home.score+' - '+away.score
+      : '0 - 0';
+    center = '<div class="score">'+escapeHtml(score)+'</div>';
+  } else {
+    var rel = relTime(m.date,m.time);
+    center = '<div class="kick-time">'+escapeHtml(m.time)+'</div><div class="kick-label">'+escapeHtml(rel||'انطلاق')+'</div>';
+  }
+
+  var foot = hasLink
+    ? '<div class="card-foot"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><polygon points="2,1 11,6 2,11" fill="#fff"/></svg>شاهد على مصطفى تيفي</div>'
+    : '';
+
+  var inner =
+    '<div class="card-head">'+
+      '<div class="league-row">'+
+        '<img src="'+escapeHtml(assetUrl(league.logo))+'" alt="'+escapeHtml(leagueName)+' - مصطفى تيفي" class="league-img" loading="lazy" width="20" height="20" onerror="this.style.display=\'none\'">'+
+        '<span class="league-name">'+escapeHtml(leagueName)+'</span>'+
+      '</div>'+
+      '<span class="badge '+st.cls+'">'+st.label+'</span>'+
+    '</div>'+
+    '<div class="card-body">'+
+      '<div class="teams">'+
+        '<div class="team">'+
+          '<img src="'+escapeHtml(assetUrl(home.logo))+'" alt="'+escapeHtml(homeName)+'" class="team-logo" loading="lazy" width="46" height="46" onerror="this.src=\''+FALLBACK+'\'">'+
+          '<span class="team-name">'+escapeHtml(homeName)+'</span>'+
+        '</div>'+
+        '<div class="center-col">'+center+'</div>'+
+        '<div class="team">'+
+          '<img src="'+escapeHtml(assetUrl(away.logo))+'" alt="'+escapeHtml(awayName)+'" class="team-logo" loading="lazy" width="46" height="46" onerror="this.src=\''+FALLBACK+'\'">'+
+          '<span class="team-name">'+escapeHtml(awayName)+'</span>'+
+        '</div>'+
+      '</div>'+
+    '</div>'+foot;
+
+  return '<a href="'+escapeHtml(watchUrl)+'" class="card'+(done?' finished':'')+'"'+
+    (hasLink ? ' target="_blank" rel="nofollow"' : ' aria-disabled="true"')+
+    ' aria-label="شاهد '+escapeHtml(homeName)+' ضد '+escapeHtml(awayName)+' على مصطفى تيفي">'+inner+'</a>';
+}
+
+function show(id,block){document.getElementById(id).style.display=block||'block'}
+function hide(id){document.getElementById(id).style.display='none'}
+
+function load(){
+  fetch(API+(API.indexOf('?')<0?'?':'&')+'t='+new Date().toISOString().replace(/\D/g,'').slice(0,12),{headers:{Accept:'application/json'}})
+    .then(function(r){if(!r.ok)throw new Error('err');return r.text();})
+    .then(window.kfDecode)
+    .then(function(data){
+      hide('loading');
+      var matches = Array.isArray(data) ? data : (data.matches || []);
+      if(!matches.length){
+        show('loading');
+        document.getElementById('loading').innerHTML =
+          '<div class="state-icon">⚽</div><h3>لا توجد مباريات اليوم</h3><p>عد لاحقاً لمشاهدة البث المباشر على مصطفى تيفي.</p>';
+        return;
+      }
+      var grid = document.getElementById('grid');
+      var sorted = matches.slice().sort(function(a,b){return rank(a)-rank(b)});
+      grid.innerHTML = sorted.map(function(m){return card(m,data)}).join('');
+      show('grid','grid');
+    })
+    .catch(function(){
+      hide('loading');
+      show('error');
+    });
+}
+
+if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',load);
+} else {
+  load();
+}
+
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a70cf9d3e83d4dd6873563855f171b5d","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
