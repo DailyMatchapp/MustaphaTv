@@ -986,55 +986,101 @@ function streamUrl(m, defaults){
   return 'https://'+liveDomain+'/kora.html?m='+encodeURIComponent(m.id)+'&ref='+encodeURIComponent(window.location.hostname);
 }
 
-/* وقت الانطلاق من الـ API بالتوقيت العالمي — نضيف Z ليُقرأ كـ UTC */
-function relTime(date,time){
-  if(!date||!time) return null;
-  var p=String(time).split(':');
-  if(p.length<2) return null;
-  var kick=new Date(date+'T'+pad(+p[0])+':'+pad(+p[1])+':00Z');
-  if(isNaN(kick)) return null;
-  var diff=Math.round((kick-Date.now())/60000);
-  if(diff<=0) return null;
-  var h=Math.floor(diff/60), mn=diff%60;
-  if(h===0)  return 'بعد '+mn+' دقيقة';
-  if(mn===0) return 'بعد '+h+' ساعة';
-  return 'بعد '+h+' س '+mn+' د';
+
+
+/* قراءة تاريخ ووقت المباراة وتحويله إلى توقيت صحيح */
+function getKickoffDate(date, time){
+  if(!date || !time) return null;
+  var dStr = String(date).trim().split('T')[0];
+  var tStr = String(time).trim().toUpperCase();
+  var isPM = tStr.indexOf('PM') !== -1;
+  var isAM = tStr.indexOf('AM') !== -1;
+  tStr = tStr.replace(/AM|PM/g, '').trim();
+
+  var p = tStr.split(':');
+  if(p.length < 2) return null;
+  var hNum = parseInt(p[0], 10);
+  var mNum = parseInt(p[1], 10);
+  if(isNaN(hNum) || isNaN(mNum)) return null;
+
+  if(isPM && hNum < 12) hNum += 12;
+  if(isAM && hNum === 12) hNum = 0;
+
+  // ملاحظة التوقيت: 'Z' تعني أن وقت الـ API عالمي UTC
+  // إذا لاحظت بعد التجربة فرق ساعات، غيّر 'Z' إلى '+03:00' (السعودية) أو '+02:00' (مصر)
+  var kick = new Date(dStr + 'T' + pad(hNum) + ':' + pad(mNum) + ':00Z');
+  return isNaN(kick.getTime()) ? null : kick;
 }
 
-function status(s){
-  s=parseInt(s);
-  if(s===1||s===3) return {label:'<span class="dot" aria-hidden="true"></span>مباشر',cls:'badge-live',live:true};
-  if(s===2) return {label:'انتهت',cls:'badge-finished',live:false};
-  return {label:'قادمة',cls:'badge-upcoming',live:false};
+/* تحويل وقت المباراة إلى التوقيت المحلي لهاتف الزائر */
+function formatLocalTime(kick, fallbackTime){
+  if(!kick) return fallbackTime || '';
+  return pad(kick.getHours()) + ':' + pad(kick.getMinutes());
 }
 
-function rank(m){var s=parseInt(m.status);return (s===1||s===3)?0:(s===2?2:1)}
+/* حساب الوقت المتبقي لبدء المباراة */
+function relTime(kick){
+  if(!kick) return null;
+  var diff = Math.round((kick.getTime() - Date.now()) / 60000);
+  if(diff <= 0) return null;
+  var h = Math.floor(diff / 60), mn = diff % 60;
+  if(h === 0)  return 'بعد ' + mn + ' دقيقة';
+  if(mn === 0) return 'بعد ' + h + ' ساعة';
+  return 'بعد ' + h + ' س ' + mn + ' د';
+}
 
-function card(m,defaults){
-  var st   = status(m.status);
+/* تحديد حالة المباراة الفعلية بمقارنة الحالة مع وقت الانطلاق */
+function getMatchStatus(m){
+  var s = parseInt(m.status, 10);
+  var kick = getKickoffDate(m.date, m.time);
+  var now = Date.now();
+
+  if(s === 2){
+    return {label:'انتهت', cls:'badge-finished', live:false, done:true, rank:2, kick:kick};
+  }
+
+  // منع ظهور "مباشر" إذا كان موعد الانطلاق لم يحن بعد (أكثر من دقيقة متبقية)
+  if((s === 1 || s === 3) && kick && (kick.getTime() - now) > 60000){
+    return {label:'قادمة', cls:'badge-upcoming', live:false, done:false, rank:1, kick:kick};
+  }
+
+  if(s === 1 || s === 3){
+    return {label:'<span class="dot" aria-hidden="true"></span>مباشر', cls:'badge-live', live:true, done:false, rank:0, kick:kick};
+  }
+
+  return {label:'قادمة', cls:'badge-upcoming', live:false, done:false, rank:1, kick:kick};
+}
+
+function rank(m){
+  return getMatchStatus(m).rank;
+}
+
+function card(m, defaults){
+  var st   = getMatchStatus(m);
   var live = st.live;
-  var done = parseInt(m.status)===2;
+  var done = st.done;
   var league = m.league || {};
   var home = m.home || {};
   var away = m.away || {};
   var leagueName = league.name_ar || league.name || '';
   var homeName = home.name_ar || home.name || '';
   var awayName = away.name_ar || away.name || '';
-  var generatedUrl = streamUrl(m,defaults);
-  var hasLink = Number(m.active)===1 &&
-    Number(m.has_channels)===1 &&
+  var generatedUrl = streamUrl(m, defaults);
+  var hasLink = Number(m.active) === 1 &&
+    Number(m.has_channels) === 1 &&
     Boolean(generatedUrl);
   var watchUrl = hasLink ? generatedUrl : '#';
 
   var center;
-  if(live||done){
+  if(live || done){
     var score = home.score != null && away.score != null
-      ? home.score+' - '+away.score
+      ? home.score + ' - ' + away.score
       : '0 - 0';
-    center = '<div class="score">'+escapeHtml(score)+'</div>';
+    center = '<div class="score">' + escapeHtml(score) + '</div>';
   } else {
-    var rel = relTime(m.date,m.time);
-    center = '<div class="kick-time">'+escapeHtml(m.time)+'</div><div class="kick-label">'+escapeHtml(rel||'انطلاق')+'</div>';
+    var rel = relTime(st.kick);
+    var localKick = formatLocalTime(st.kick, m.time);
+    center = '<div class="kick-time">' + escapeHtml(localKick) + '</div><div class="kick-label">' + escapeHtml(rel || 'انطلاق') + '</div>';
   }
 
   var foot = hasLink
@@ -1067,6 +1113,9 @@ function card(m,defaults){
     (hasLink ? ' target="_blank" rel="nofollow"' : ' aria-disabled="true"')+
     ' aria-label="شاهد '+escapeHtml(homeName)+' ضد '+escapeHtml(awayName)+' على مصطفى تيفي">'+inner+'</a>';
 }
+
+
+
 
 function show(id,block){document.getElementById(id).style.display=block||'block'}
 function hide(id){document.getElementById(id).style.display='none'}
