@@ -1124,7 +1124,7 @@ function hide(id){document.getElementById(id).style.display='none'}
 
 function load(){
   // ضع هنا دومين موقعك فقط (مع www وبدونها)
-  var allowed = ['https://mustaphatv.vercel.app', 'www.mustaphatv.vercel.app'];
+  var allowed = ['mustaphatv.vercel.app', 'www.mustaphatv.vercel.app'];
   var host = window.location.hostname.toLowerCase();
   if(allowed.indexOf(host) === -1){
     hide('loading');
